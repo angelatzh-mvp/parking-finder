@@ -1,6 +1,6 @@
 {
  "meta": {
-  "builtAt": "2026-11-23T03:56:23.794Z",
+  "builtAt": "2026-12-04T16:16:19.332Z",
   "sources": {
    "utg": {
     "label": "台灣聯通",
@@ -40,7 +40,7 @@
   "noGeo": 0,
   "geoPending": 0,
   "overridden": 2,
-  "coordFixed": 382
+  "coordFixed": 412
  },
  "lots": [
   {
@@ -3637,8 +3637,8 @@
    "city": "新北市",
    "district": "板橋區",
    "address": "板橋區文化路二段413號",
-   "lat": 25.0334813,
-   "lng": 121.47541,
+   "lat": 25.0333197,
+   "lng": 121.4739513,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -3652,8 +3652,8 @@
    "city": "新北市",
    "district": "板橋區",
    "address": "板橋區重慶路265號",
-   "lat": 25.001321,
-   "lng": 121.4629649,
+   "lat": 24.9997044,
+   "lng": 121.4636487,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -4288,8 +4288,8 @@
    "city": "新北市",
    "district": "三重區",
    "address": "三重區重陽路一段60巷101號B1-B3F",
-   "lat": 25.0582242,
-   "lng": 121.4854059,
+   "lat": 25.0578198,
+   "lng": 121.4830808,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -4664,8 +4664,8 @@
    "city": "台北市",
    "district": "大同區",
    "address": "大同區延平北路四段205號",
-   "lat": 25.0756739,
-   "lng": 121.5118405,
+   "lat": 25.074322,
+   "lng": 121.511759,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -4695,8 +4695,8 @@
    "city": "台北市",
    "district": "大同區",
    "address": "大同區塔城街11號地下停車場",
-   "lat": 25.0492317,
-   "lng": 121.510277,
+   "lat": 25.0509661,
+   "lng": 121.5104932,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -5027,8 +5027,8 @@
    "city": "台北市",
    "district": "信義區",
    "address": "信義區大道路116號地下1至4層",
-   "lat": 25.040638,
-   "lng": 121.5825313,
+   "lat": 25.0388979,
+   "lng": 121.5821819,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -5118,8 +5118,8 @@
    "city": "台北市",
    "district": "士林區",
    "address": "士林區葫蘆街83號",
-   "lat": 25.0801826,
-   "lng": 121.5092364,
+   "lat": 25.081105,
+   "lng": 121.5085325,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -5637,8 +5637,8 @@
    "city": "台北市",
    "district": "文山區",
    "address": "文山區興隆路二段97號旁",
-   "lat": 24.9989098,
-   "lng": 121.5461266,
+   "lat": 24.9994354,
+   "lng": 121.5473523,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -6015,8 +6015,8 @@
    "city": "台北市",
    "district": "北投區",
    "address": "北投區光明路1號",
-   "lat": 25.1328854,
-   "lng": 121.5001041,
+   "lat": 25.1330117,
+   "lng": 121.4979217,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -6363,8 +6363,8 @@
    "city": "桃園市",
    "district": "平鎮區",
    "address": "平鎮區北勢里和平路85號旁",
-   "lat": 24.9467529,
-   "lng": 121.2201361,
+   "lat": 24.948249,
+   "lng": 121.221311,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -7055,8 +7055,8 @@
    "city": "新竹縣市",
    "district": "東區",
    "address": "東區忠孝路54號",
-   "lat": 24.8006835,
-   "lng": 120.989961,
+   "lat": 24.8022571,
+   "lng": 120.9908829,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -7236,8 +7236,8 @@
    "city": "新竹縣市",
    "district": "竹北市",
    "address": "竹北市中崙里福興一路32號對面停車場",
-   "lat": 24.8260533,
-   "lng": 121.0031594,
+   "lat": 24.8260142,
+   "lng": 121.0053655,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -7942,8 +7942,8 @@
    "city": "台中市",
    "district": "豐原區",
    "address": "豐原區豐原大道七段391號",
-   "lat": 24.2627765,
-   "lng": 120.7140809,
+   "lat": 24.2618463,
+   "lng": 120.7126199,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -8363,8 +8363,8 @@
    "city": "台中市",
    "district": "大里區",
    "address": "大里區國光里德芳南路437號旁",
-   "lat": 24.1035452,
-   "lng": 120.684703,
+   "lat": 24.1039739,
+   "lng": 120.6834945,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -8753,8 +8753,8 @@
    "city": "台中市",
    "district": "南區",
    "address": "南區長榮里復興路三段259號旁停車場",
-   "lat": 24.1323059,
-   "lng": 120.6779422,
+   "lat": 24.1316482,
+   "lng": 120.6764746,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -8783,8 +8783,8 @@
    "city": "台中市",
    "district": "太平區",
    "address": "太平區新高里立文街165號",
-   "lat": 24.15781,
-   "lng": 120.7166443,
+   "lat": 24.1588129,
+   "lng": 120.7159378,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -8873,8 +8873,8 @@
    "city": "台中市",
    "district": "太平區",
    "address": "太平區光明里環太東路301號旁",
-   "lat": 24.1535582,
-   "lng": 120.7266171,
+   "lat": 24.1526263,
+   "lng": 120.7260073,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -9173,8 +9173,8 @@
    "city": "台中市",
    "district": "大雅區",
    "address": "大雅區大雅里大雅路149號旁",
-   "lat": 24.2242543,
-   "lng": 120.6489131,
+   "lat": 24.2255088,
+   "lng": 120.6475998,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -9488,8 +9488,8 @@
    "city": "台中市",
    "district": "南屯區",
    "address": "南屯區大業里大墩十二街111號旁停車場",
-   "lat": 24.1499413,
-   "lng": 120.6510064,
+   "lat": 24.1499544,
+   "lng": 120.6527439,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -9863,8 +9863,8 @@
    "city": "南投縣",
    "district": "埔里鎮",
    "address": "埔里鎮大學路1號",
-   "lat": 23.9521457,
-   "lng": 120.9295094,
+   "lat": 23.9518784,
+   "lng": 120.9309259,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -9998,8 +9998,8 @@
    "city": "彰化縣",
    "district": "員林市",
    "address": "員林市三條里忠孝街67號對面公園停車場",
-   "lat": 23.9569578,
-   "lng": 120.5815085,
+   "lat": 23.9566675,
+   "lng": 120.5833471,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -10463,8 +10463,8 @@
    "city": "雲林縣",
    "district": "斗南鎮",
    "address": "斗南鎮南昌里莒光街33號",
-   "lat": 23.6699265,
-   "lng": 120.4777424,
+   "lat": 23.6710941,
+   "lng": 120.4786587,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -11367,8 +11367,8 @@
    "city": "高雄市",
    "district": "鳳山區",
    "address": "鳳山區瑞隆東路99號",
-   "lat": 22.6062776,
-   "lng": 120.3417428,
+   "lat": 22.606262,
+   "lng": 120.342779,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -11622,8 +11622,8 @@
    "city": "高雄市",
    "district": "三民區",
    "address": "三民區明仁路145號對面",
-   "lat": 22.6614312,
-   "lng": 120.3143837,
+   "lat": 22.662719,
+   "lng": 120.313116,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -11757,8 +11757,8 @@
    "city": "高雄市",
    "district": "仁武區",
    "address": "仁武區京吉一路298號對面",
-   "lat": 22.6820934,
-   "lng": 120.3417336,
+   "lat": 22.6811803,
+   "lng": 120.3400993,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -11802,8 +11802,8 @@
    "city": "高雄市",
    "district": "楠梓區",
    "address": "楠梓區常順街6號對面",
-   "lat": 22.73261,
-   "lng": 120.33512,
+   "lat": 22.7320856,
+   "lng": 120.337003,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -12180,8 +12180,8 @@
    "city": "高雄市",
    "district": "小港區",
    "address": "小港區平和路18號",
-   "lat": 22.5613035,
-   "lng": 120.3353752,
+   "lat": 22.5631808,
+   "lng": 120.3349305,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -12526,8 +12526,8 @@
    "city": "屏東縣",
    "district": "東港鎮",
    "address": "東港鎮朝隆路313號",
-   "lat": 22.4684679,
-   "lng": 120.4453304,
+   "lat": 22.467951,
+   "lng": 120.4433543,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -12841,8 +12841,8 @@
    "city": "台東縣",
    "district": "台東市",
    "address": "台東市博愛路373號",
-   "lat": 22.7557216,
-   "lng": 121.1472276,
+   "lat": 22.7545243,
+   "lng": 121.1462851,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -18781,8 +18781,8 @@
    "city": "台北市",
    "district": "南港區",
    "address": "台北市南港區新民街37號旁空地",
-   "lat": 25.0557063,
-   "lng": 121.6111332,
+   "lat": 25.056192,
+   "lng": 121.613019,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
