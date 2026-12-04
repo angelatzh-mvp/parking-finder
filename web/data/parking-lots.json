@@ -1,42 +1,42 @@
 {
  "meta": {
-  "builtAt": "2026-12-04T16:16:19.332Z",
+  "builtAt": "2026-11-30T02:22:50.738Z",
   "sources": {
    "utg": {
     "label": "台灣聯通",
-    "scrapedAt": "2026-11-23T01:18:40.808Z",
+    "scrapedAt": "2026-11-30T02:21:31.737Z",
     "count": 252
    },
    "carmochi": {
     "label": "車麻吉",
-    "updatedAt": "2026-06-26",
-    "scrapedAt": "2026-11-23T01:18:41.293Z",
-    "count": 619
+    "updatedAt": "2026-11-25",
+    "scrapedAt": "2026-11-30T02:21:32.412Z",
+    "count": 625
    },
    "dodohome": {
     "label": "嘟嘟房",
-    "scrapedAt": "2026-11-23T01:18:46.788Z",
-    "count": 388
+    "scrapedAt": "2026-11-30T02:21:34.506Z",
+    "count": 393
    },
    "tps": {
     "label": "24TPS",
-    "scrapedAt": "2026-11-23T01:18:49.425Z",
+    "scrapedAt": "2026-11-30T02:21:36.407Z",
     "count": 34
    },
    "vivipark": {
     "label": "ViVi PARK",
-    "scrapedAt": "2026-11-23T01:18:50.948Z",
-    "count": 218
+    "scrapedAt": "2026-11-30T02:21:38.456Z",
+    "count": 217
    },
    "parkinsys": {
     "label": "銓營",
-    "scrapedAt": "2026-11-23T01:19:03.952Z",
+    "scrapedAt": "2026-11-30T02:21:50.436Z",
     "count": 19
    }
   },
-  "total": 1475,
-  "mergedBoth": 22,
-  "consolidated": 17,
+  "total": 1480,
+  "mergedBoth": 26,
+  "consolidated": 18,
   "noGeo": 0,
   "geoPending": 0,
   "overridden": 2,
@@ -4636,6 +4636,54 @@
    "address": "新北市五股區新五路3段342號旁",
    "lat": 25.091713,
    "lng": 121.447739,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "pkixc4v",
+   "brands": [
+    "carmochi",
+    "vivipark"
+   ],
+   "name": "ViVi PARK 淡海沙崙路停車場",
+   "city": "新北市",
+   "district": "淡水區",
+   "address": "淡水區沙崙路50號旁空地",
+   "lat": 25.1814939,
+   "lng": 121.4214868,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "p1aook2u",
+   "brands": [
+    "carmochi",
+    "vivipark"
+   ],
+   "name": "ViVi PARK 汐止東科停車場",
+   "city": "新北市",
+   "district": "汐止區",
+   "address": "汐止區新台五路一段82之116號B1~B3",
+   "lat": 25.060304,
+   "lng": 121.64726,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "pn2r62k",
+   "brands": [
+    "carmochi",
+    "vivipark"
+   ],
+   "name": "ViVi PARK 江翠國中活動中心停車場",
+   "city": "新北市",
+   "district": "板橋區",
+   "address": "板橋區光武街121號對面",
+   "lat": 25.0277338,
+   "lng": 121.4664957,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -12473,6 +12521,53 @@
    "totalSpace": null
   },
   {
+   "id": "p1056vtl",
+   "brands": [
+    "carmochi",
+    "vivipark"
+   ],
+   "name": "ViVi PARK 樂群國小停車場",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "address": "前鎮區育群街273巷54號前空地",
+   "lat": 22.6074559,
+   "lng": 120.3219822,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "p1yaxv7s",
+   "brands": [
+    "carmochi",
+    "vivipark"
+   ],
+   "name": "ViVi PARK 高雄三民國小停車場",
+   "city": "高雄市",
+   "district": "三民區",
+   "address": "三民區建國三路210號",
+   "lat": 22.6389436,
+   "lng": 120.2983361,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "p6vluo0",
+   "brands": [
+    "carmochi"
+   ],
+   "name": "ViVi PARK 大智路停車場",
+   "city": "高雄市",
+   "district": "鹽埕區",
+   "address": "鹽埕區大智街58號旁空地",
+   "lat": 22.7902977,
+   "lng": 120.3032817,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
    "id": "p1bkf3f8",
    "brands": [
     "carmochi"
@@ -17903,6 +17998,81 @@
    "totalSpace": null
   },
   {
+   "id": "ppm1l9d",
+   "brands": [
+    "dodohome"
+   ],
+   "name": "梅花一路站",
+   "city": "台南市",
+   "district": "安南區",
+   "address": "台南市安南區梅花一路170號旁停車場",
+   "lat": 23.039292,
+   "lng": 120.199828,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "p1jwjq8",
+   "brands": [
+    "dodohome"
+   ],
+   "name": "善化裕德路站",
+   "city": "台南市",
+   "district": "善化區",
+   "address": "台南市善化區裕德路9號對面停車場",
+   "lat": 23.133105,
+   "lng": 120.291004,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "p19k0q7i",
+   "brands": [
+    "dodohome"
+   ],
+   "name": "新建路17巷站",
+   "city": "台南市",
+   "district": "南區",
+   "address": "台南市南區新建路17巷與新興路533巷34弄交叉口停車場",
+   "lat": 22.97281,
+   "lng": 120.186455,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "pjt0xmw",
+   "brands": [
+    "dodohome"
+   ],
+   "name": "歸仁七路站",
+   "city": "台南市",
+   "district": "歸仁區",
+   "address": "台南市歸仁區歸仁七路46巷與歸仁七路30巷間停車場",
+   "lat": 22.928047,
+   "lng": 120.288394,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "p43q2af",
+   "brands": [
+    "dodohome"
+   ],
+   "name": "歸仁十三路站",
+   "city": "台南市",
+   "district": "歸仁區",
+   "address": "台南市歸仁區歸仁十三路一段111號旁停車場",
+   "lat": 22.924218,
+   "lng": 120.290146,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
    "id": "p11smvhb",
    "brands": [
     "dodohome"
@@ -18983,6 +19153,21 @@
    "totalSpace": null
   },
   {
+   "id": "p1joifln",
+   "brands": [
+    "vivipark"
+   ],
+   "name": "秀朗福利站場",
+   "city": "新北市",
+   "district": "永和區",
+   "address": "新北市永和區永利路248號",
+   "lat": 25.002883,
+   "lng": 121.524646,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
    "id": "p9jhy4u",
    "brands": [
     "vivipark"
@@ -19058,21 +19243,6 @@
    "totalSpace": null
   },
   {
-   "id": "pkixc4v",
-   "brands": [
-    "vivipark"
-   ],
-   "name": "淡海沙崙路場",
-   "city": "新北市",
-   "district": "淡水區",
-   "address": "新北市淡水區沙崙路50號旁空地",
-   "lat": 25.181624,
-   "lng": 121.421917,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
    "id": "p1e62tgr",
    "brands": [
     "vivipark"
@@ -19083,21 +19253,6 @@
    "address": "高雄市岡山區公園西路三段189號對面",
    "lat": 22.791781417009677,
    "lng": 120.2846204662971,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
-   "id": "p1056vtl",
-   "brands": [
-    "vivipark"
-   ],
-   "name": "樂群國小場",
-   "city": "高雄市",
-   "district": "前鎮區",
-   "address": "高雄市前鎮區育群街273巷54號前空地",
-   "lat": 22.607457,
-   "lng": 120.321939,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -21218,21 +21373,6 @@
    "totalSpace": null
   },
   {
-   "id": "pn2r62k",
-   "brands": [
-    "vivipark"
-   ],
-   "name": "江翠國中活動中心場",
-   "city": "新北市",
-   "district": "板橋區",
-   "address": "新北市板橋區光武街121號對面",
-   "lat": 25.028229,
-   "lng": 121.466322,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
    "id": "pw9jija",
    "brands": [
     "vivipark"
@@ -21293,21 +21433,6 @@
    "totalSpace": null
   },
   {
-   "id": "p45ekj",
-   "brands": [
-    "vivipark"
-   ],
-   "name": "北端街場",
-   "city": "高雄市",
-   "district": "鹽埕區",
-   "address": "高雄市鹽埕區北端街38號旁空地",
-   "lat": 22.631539,
-   "lng": 120.282604,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
    "id": "p1wxfjf6",
    "brands": [
     "vivipark"
@@ -21363,21 +21488,6 @@
    "address": "南投縣南投市文昌街19號",
    "lat": 23.907499,
    "lng": 120.689429,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
-   "id": "p1yaxv7s",
-   "brands": [
-    "vivipark"
-   ],
-   "name": "高雄三民國小場",
-   "city": "高雄市",
-   "district": "三民區",
-   "address": "高雄市三民區建國三路210號",
-   "lat": 22.636769,
-   "lng": 120.292061,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -21933,36 +22043,6 @@
    "address": "新北市土城區青仁路68號對面",
    "lat": 24.97843361,
    "lng": 121.45936584,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
-   "id": "p1pne5w7",
-   "brands": [
-    "vivipark"
-   ],
-   "name": "汐止東科場",
-   "city": "新北市",
-   "district": "汐止區",
-   "address": "新北市汐止區新台五路一段82之116號B1及B2F",
-   "lat": 25.06085205,
-   "lng": 121.647995,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
-   "id": "p836oj2",
-   "brands": [
-    "vivipark"
-   ],
-   "name": "基隆廟口場",
-   "city": "基隆市",
-   "district": "仁愛區",
-   "address": "基隆市仁愛區 仁三路11號B3",
-   "lat": 25.1279583,
-   "lng": 121.74461365,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
