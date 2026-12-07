@@ -1,11 +1,11 @@
 {
   "source": "wss://www.taiwan-parking.com.tw/ada/public",
-  "scrapedAt": "2026-11-30T02:21:31.737Z",
-  "count": 252,
+  "scrapedAt": "2026-12-07T02:11:31.293Z",
+  "count": 253,
   "byCity": {
-    "台北市": 71,
-    "新北市": 42,
-    "台中市": 36,
+    "台中市": 37,
+    "台北市": 72,
+    "新北市": 41,
     "桃園市": 34,
     "台南市": 29,
     "高雄市": 13,
@@ -22,6 +22,32 @@
     "新竹市": 2
   },
   "lots": [
+    {
+      "parkingId": "9018",
+      "name": "台中五權三場",
+      "city": "台中市",
+      "district": "西區",
+      "address": "台中市西區五權三街390號旁",
+      "lat": 24.1381294,
+      "lng": 120.6576756,
+      "maxHeight": null,
+      "totalSpace": 0,
+      "note": "",
+      "phone": "02-25235000"
+    },
+    {
+      "parkingId": "3570",
+      "name": "興隆場",
+      "city": "台北市",
+      "district": "文山區",
+      "address": "台北市文山區興隆路一段15號1樓,3樓",
+      "lat": 25.0043458,
+      "lng": 121.5405182,
+      "maxHeight": null,
+      "totalSpace": 0,
+      "note": "",
+      "phone": "02-25235000"
+    },
     {
       "parkingId": "3339",
       "name": "饒河場(純月租場)",
@@ -901,19 +927,6 @@
       "address": "台中市太平區中和街366、368號",
       "lat": 24.135281,
       "lng": 120.725948,
-      "maxHeight": null,
-      "totalSpace": 0,
-      "note": "",
-      "phone": "02-25235000"
-    },
-    {
-      "parkingId": "3555",
-      "name": "中原一場",
-      "city": "新北市",
-      "district": "新莊區",
-      "address": "新北市新莊區中原路520號旁空地",
-      "lat": 25.0544,
-      "lng": 121.445754,
       "maxHeight": null,
       "totalSpace": 0,
       "note": "",
@@ -2780,7 +2793,7 @@
     },
     {
       "parkingId": "3175",
-      "name": "遠東場",
+      "name": "遠東場(不支援線上繳費)",
       "city": "桃園市",
       "district": "桃園區",
       "address": "桃園市桃園區中正路20號",

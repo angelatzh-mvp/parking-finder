@@ -1,17 +1,17 @@
 {
  "meta": {
-  "builtAt": "2026-12-04T16:18:50.996Z",
+  "builtAt": "2026-12-07T02:13:03.345Z",
   "sources": {
    "utg": {
     "label": "台灣聯通",
-    "scrapedAt": "2026-11-30T02:21:31.737Z",
-    "count": 252
+    "scrapedAt": "2026-12-07T02:11:31.293Z",
+    "count": 253
    },
    "carmochi": {
     "label": "車麻吉",
     "updatedAt": "2026-11-25",
-    "scrapedAt": "2026-11-30T02:21:32.412Z",
-    "count": 625
+    "scrapedAt": "2026-12-07T02:11:31.804Z",
+    "count": 624
    },
    "dodohome": {
     "label": "嘟嘟房",
@@ -20,21 +20,21 @@
    },
    "tps": {
     "label": "24TPS",
-    "scrapedAt": "2026-11-30T02:21:36.407Z",
+    "scrapedAt": "2026-12-07T02:12:14.899Z",
     "count": 34
    },
    "vivipark": {
     "label": "ViVi PARK",
-    "scrapedAt": "2026-11-30T02:21:38.456Z",
-    "count": 217
+    "scrapedAt": "2026-12-07T02:12:17.256Z",
+    "count": 218
    },
    "parkinsys": {
     "label": "銓營",
-    "scrapedAt": "2026-11-30T02:21:50.436Z",
+    "scrapedAt": "2026-12-07T02:12:30.984Z",
     "count": 19
    }
   },
-  "total": 1480,
+  "total": 1481,
   "mergedBoth": 26,
   "consolidated": 18,
   "noGeo": 0,
@@ -43,6 +43,36 @@
   "coordFixed": 412
  },
  "lots": [
+  {
+   "id": "pi07vcp",
+   "brands": [
+    "utg"
+   ],
+   "name": "台中五權三場",
+   "city": "台中市",
+   "district": "西區",
+   "address": "台中市西區五權三街390號旁",
+   "lat": 24.1381294,
+   "lng": 120.6576756,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": 0
+  },
+  {
+   "id": "p19uuiv7",
+   "brands": [
+    "utg"
+   ],
+   "name": "興隆場",
+   "city": "台北市",
+   "district": "文山區",
+   "address": "台北市文山區興隆路一段15號1樓,3樓",
+   "lat": 25.0043458,
+   "lng": 121.5405182,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": 0
+  },
   {
    "id": "p1aery47",
    "brands": [
@@ -984,21 +1014,6 @@
    "address": "台中市太平區中和街366、368號",
    "lat": 24.135281,
    "lng": 120.725948,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": 0
-  },
-  {
-   "id": "pw8pf0g",
-   "brands": [
-    "utg"
-   ],
-   "name": "中原一場",
-   "city": "新北市",
-   "district": "新莊區",
-   "address": "新北市新莊區中原路520號旁空地",
-   "lat": 25.0544,
-   "lng": 121.445754,
    "note": "",
    "maxHeight": null,
    "totalSpace": 0
@@ -2994,7 +3009,7 @@
    "address": "桃園市桃園區中正路20號",
    "lat": 24.990118,
    "lng": 121.31424,
-   "note": "",
+   "note": "不支援線上繳費",
    "maxHeight": 1.8,
    "totalSpace": 0
   },
@@ -9253,21 +9268,6 @@
    "address": "西屯區惠來里西屯路二段206-2號旁停車場",
    "lat": 24.168423,
    "lng": 120.649374,
-   "note": "",
-   "maxHeight": null,
-   "totalSpace": null
-  },
-  {
-   "id": "p17buoc9",
-   "brands": [
-    "carmochi"
-   ],
-   "name": "城市車旅台中醫院",
-   "city": "台中市",
-   "district": "西區",
-   "address": "西區廣民里三民路一段199號停車場",
-   "lat": 24.140226,
-   "lng": 120.675711,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
@@ -19253,6 +19253,21 @@
    "address": "高雄市岡山區公園西路三段189號對面",
    "lat": 22.791781417009677,
    "lng": 120.2846204662971,
+   "note": "",
+   "maxHeight": null,
+   "totalSpace": null
+  },
+  {
+   "id": "pzi1cmq",
+   "brands": [
+    "vivipark"
+   ],
+   "name": "金山北路場",
+   "city": "台北市",
+   "district": "中正區",
+   "address": "台北市中正區金山北路1號",
+   "lat": 25.044142,
+   "lng": 121.530406,
    "note": "",
    "maxHeight": null,
    "totalSpace": null
