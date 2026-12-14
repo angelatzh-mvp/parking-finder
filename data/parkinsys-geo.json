@@ -1,6 +1,6 @@
 {
   "source": "https://www.parkinsys.com.tw/product.php",
-  "scrapedAt": "2026-12-07T02:12:30.984Z",
+  "scrapedAt": "2026-12-14T09:17:19.207Z",
   "count": 19,
   "byCity": {
     "新北市": 8,
@@ -165,7 +165,7 @@
       "lng": 120.6145862
     }
   ],
-  "geocodedAt": "2026-12-07T02:12:31.142Z",
+  "geocodedAt": "2026-12-14T09:17:46.849Z",
   "hits": 19,
   "misses": 0
 }
